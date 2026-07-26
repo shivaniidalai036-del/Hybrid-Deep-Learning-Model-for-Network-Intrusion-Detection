@@ -1,0 +1,1 @@
+install python3.10 to run this project
